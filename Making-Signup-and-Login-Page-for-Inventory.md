@@ -6,3 +6,8 @@
 
       Run the command "python manage.py runserver" and see the "log in and signup page" up and running.
 
+Fields in Register Form :
+* Name
+* E-Mail id
+* Password
+
