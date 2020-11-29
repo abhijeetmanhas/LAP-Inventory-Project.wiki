@@ -8,8 +8,8 @@ One can know the present state of the inventory per equipment/material and can s
 - Revert mail - A revert mail is sent to the user if the Request to purchase the equipment is accepted/rejected by the admin .
 
 **Admin control features**
-- Can update quantity of chemicals left
+- Can update quantity of lab-equipments/materials/chemicals left
 - Modify prices
 - Insert items to the inventory
 - Accept and Reject orders
-- Send remarks on oreders
+- Send remarks on orders
